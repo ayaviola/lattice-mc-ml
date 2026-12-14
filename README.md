@@ -1,6 +1,8 @@
 >>IMRaD
 
+##Project Structure
 
+```
 lattice-mc-ml/
 ├── src/
 │   └── LatticeMCML.jl
@@ -11,3 +13,4 @@ lattice-mc-ml/
 ├── CONTRIBUTING.md
 ├── .gitignore
 └── LICENSE
+```
